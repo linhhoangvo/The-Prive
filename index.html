@@ -53,6 +53,13 @@ header .controls{width:100%;gap:12px}header .btn{margin-left:auto;font-size:11px
 @media(max-width:480px){.logo{font-size:16px;letter-spacing:1.8px;left:46%}header{padding:0 4%}header .controls{gap:9px}header .btn{padding:10px 8px;letter-spacing:0}.hero{align-items:flex-end;padding-bottom:145px}}
 @media(max-width:360px){.logo{font-size:14px;letter-spacing:1px}.controls button{width:39px;height:39px}}
 .hero img,.hero:after{left:0;top:0;right:0;bottom:0}.hero{overflow:hidden}nav,.controls,.stats{gap:0}nav a+a{margin-left:2.6vw}.controls>*+*{margin-left:14px}.stats{justify-content:space-between}@media(max-width:940px){nav a+a{margin-left:0}nav.open{gap:18px}#menu{margin-left:0}#language{margin-left:10px}}@media(max-width:850px){.row{gap:0}.row>div{margin-top:30px}#homes>div{margin:0 0 30px}.controls>*+*{margin-left:8px}}
+
+#homes{text-align:center}#homes p{margin:0 auto 36px;max-width:720px}
+.units{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vw;margin:3vw 0}
+.plan{display:block;padding:0 0 20px}.plan img{aspect-ratio:1.5;object-fit:contain;margin-bottom:22px}.plan strong{font-size:clamp(24px,2.3vw,42px)}.plan span{display:block;margin:12px 0;font-size:13px}.plan em{font:14px Arial;color:var(--brass)}
+#finish{padding-bottom:0}#finish details{border-top:1px solid #ccc3b3;padding:14px 0}summary{cursor:pointer;font:22px Georgia,serif}#finish details p{margin-bottom:0}
+#gallery img{object-fit:contain;background:#eeeae0}#gallery .controls{margin-bottom:18px}
+@media(max-width:760px){.units{grid-template-columns:1fr;gap:34px;margin-bottom:32px}#gallery img{height:auto}#caption{font-size:16px}}
 </style>
 <header><a class="logo" href="#">THE PRIVÉ</a><nav><a href="#river" data-en="Location">Vị trí</a><a href="#homes" data-en="Residences">Căn hộ</a><a href="#gallery" data-en="Amenities">Tiện ích</a></nav><div class="controls"><button id="language" style="border:0;width:auto;font:14px Arial">EN</button><a class="btn" href="#contact" data-en="Enquire ↗">Nhận báo giá ↗</a><button style="border:0;width:auto" id="menu" aria-label="Menu">☰</button></div></header>
 <main><div class="hero"><img id="cover" src="17.webp" alt="The Privé" fetchpriority="high"><div class="intro">
@@ -64,11 +71,16 @@ header .controls{width:100%;gap:12px}header .btn{margin-left:auto;font-size:11px
 <p data-en="On Song Hành Road in Bình Trưng, the towers of The Privé follow the curve of the Giồng Ông Tố River. From the balconies, views range from the water to the city skyline, depending on the residence.">Từ đường Song Hành, phường Bình Trưng, các tòa tháp The Privé trải dọc theo khúc quanh sông Giồng Ông Tố. Tùy vị trí căn hộ, từ ban công bạn có thể nhìn ra mặt sông hoặc về phía trung tâm thành phố.</p>
 <div class="stats"><div><b>6.7 ha</b><span data-en="Site area">Diện tích</span></div><div><b>12</b><span data-en="Towers">Tòa tháp</span></div><div><b>33–35</b><span data-en="Floors">Tầng</span></div></div>
 <a class="link" href="https://www.google.com/maps/search/?api=1&query=The+Prive+Song+Hanh+Binh+Trung+Ho+Chi+Minh" data-en="Open Google Maps ↗">Xem trên Google Maps ↗</a></div></section>
-<section id="homes" class="row"><div><small data-en="The residences">Các loại căn hộ</small><h2 data-en="Choose a floor plan">Chọn mặt bằng</h2><p data-en="Select a sample plan to enlarge it. Areas shown are net usable areas. Garden duplexes and penthouses are also featured in the catalogue.">Chọn từng căn để xem bản vẽ mẫu và cách bố trí phòng. Diện tích dưới đây là diện tích thông thủy. Dự án còn có căn hộ thông tầng sân vườn và penthouse.</p>
-<button class="plan"><strong data-en="1 bedroom">1 phòng ngủ</strong><span>C1-1　44.7 m²　↗</span></button>
-<button class="plan"><strong data-en="2 bedrooms">2 phòng ngủ</strong><span>B2-1　80.7 m²　↗</span></button>
-<button class="plan"><strong data-en="3 bedrooms">3 phòng ngủ</strong><span>A1-1　89.7 m²　↗</span></button><br><a href="#contact" class="link" data-en="Ask about available units ↗">Hỏi về căn đang bán ↗</a></div><img src="355.webp" alt="The Privé · Interior" loading="lazy"></section>
-<section id="gallery"><small data-en="Amenities">Tiện ích nội khu</small><h2 data-en="Life at The Privé">Sống tại The Privé</h2><img id="feature" src="144.webp" alt="" loading="lazy"><div class="controls"><span aria-live="polite" id="caption"></span><button aria-label="Previous">←</button><button aria-label="Next">→</button></div></section></main>
+<section id="homes"><small data-en="The residences">Không gian sống</small><h2 data-en="Inside the show apartments">Khám phá căn hộ mẫu</h2>
+<p data-en="Explore three show apartments and compare sample plans by net usable area. The layout and furnishings shown may differ from the home you select.">Xem hình ảnh thực tế của ba căn hộ mẫu và so sánh diện tích thông thủy trên từng bản vẽ. Cách bố trí và nội thất trong ảnh có thể khác với căn bạn chọn.</p>
+<div class="units"><button class="plan"><img src="one.webp" loading="lazy" alt="The Privé · 1 PN"><strong data-en="1 bedroom">1 phòng ngủ</strong><span>C1-1　·　44.7 m²</span><em data-en="View sample plan ↗">Xem mặt bằng mẫu ↗</em></button><button class="plan"><img src="two.webp" loading="lazy" alt="The Privé · 2 PN"><strong data-en="2 bedrooms">2 phòng ngủ</strong><span>B2-1　·　80.7 m²</span><em data-en="View sample plan ↗">Xem mặt bằng mẫu ↗</em></button><button class="plan"><img src="three.webp" loading="lazy" alt="The Privé · 3 PN"><strong data-en="3 bedrooms">3 phòng ngủ</strong><span>A1-1　·　89.7 m²</span><em data-en="View sample plan ↗">Xem mặt bằng mẫu ↗</em></button></div><a class="link" href="#contact" data-en="Ask about available residences ↗">Hỏi về căn đang bán ↗</a></section>
+<section id="finish" class="row"><img src="355.webp" alt="The Privé · Interior rendering" loading="lazy"><div>
+<small data-en="Towers 9, 10 & 11">Tháp 9, 10 và 11</small><h2 data-en="Finishes & fittings">Tiêu chuẩn bàn giao</h2>
+<details open><summary data-en="Living room & loggia">Phòng khách và lô gia</summary><p data-en="The living room features semi-gloss porcelain tiles measuring 800 × 800 mm. A sliding door with Low-E double glazing opens onto the loggia.">Phòng khách lát gạch porcelain bóng mờ 800 × 800 mm. Cửa trượt ra lô gia dùng kính hộp Low-E và khung nhôm sơn tĩnh điện.</p></details>
+<details><summary data-en="Kitchen appliances">Thiết bị bếp</summary><p data-en="The handover list includes an induction hob, built-in oven, built-in microwave and extractor hood from Bosch, Brandt, Teka or equivalent brands.">Danh mục gồm bếp từ, lò nướng âm tủ, lò vi sóng âm tủ và máy hút mùi của Bosch, Brandt, Teka hoặc thương hiệu tương đương.</p></details>
+<details><summary data-en="Entrance">Sảnh vào căn hộ</summary><p data-en="The fire-rated entrance door has a laminate finish. The lock accepts a fingerprint, card, passcode or physical key.">Cửa chính chống cháy hoàn thiện laminate. Khóa cửa hỗ trợ vân tay, thẻ, mật mã và chìa khóa cơ.</p></details>
+<p data-en="Check your contract appendix for the exact specifications of your apartment.">Vui lòng đối chiếu phụ lục hợp đồng để xác nhận danh mục bàn giao của từng căn.</p></div></section>
+<section id="gallery"><small data-en="Amenities">Tiện ích nội khu</small><h2 data-en="Life at The Privé">Sống tại The Privé</h2><img id="feature" src="palm.webp" alt="" loading="lazy"><div class="controls"><span aria-live="polite" id="caption"></span><button aria-label="Previous">←</button><button aria-label="Next">→</button></div><small data-en="Architectural renderings">Hình ảnh phối cảnh</small></section></main>
 <footer id="contact"><small data-en="Sales enquiries · Vũ Quỳnh">Tư vấn căn hộ · Vũ Quỳnh</small><h2 data-en="Pricing & availability">Nhận bảng giá và lịch xem nhà</h2><p style="font-size:16px" data-en="Tell Vũ Quỳnh your preferred floor plan, view and budget to check current availability or arrange a viewing.">Chia sẻ số phòng ngủ, hướng nhìn và ngân sách mong muốn để Vũ Quỳnh kiểm tra căn phù hợp và hỗ trợ đặt lịch xem nhà.</p>
 <a class="btn" href="tel:+84935850750">+84 935 850 750</a><a class="btn" href="https://zalo.me/84935850750" data-en="Chat on Zalo ↗">Nhắn Zalo ↗</a>
 <p data-en="Images and plans are illustrative. Confirm prices, specifications and availability with the sales contact before making a decision.">Hình ảnh phối cảnh và mặt bằng chỉ mang tính minh họa. Vui lòng xác nhận giá bán, thông số và tình trạng căn hộ với tư vấn viên trước khi quyết định.</p><a href="#">The Privé ↑</a></footer>
@@ -76,13 +88,13 @@ header .controls{width:100%;gap:12px}header .btn{margin-left:auto;font-size:11px
 <script>
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
 let en=false,slide=0,g=0;
-const photos=[[144,'Hồ bơi giữa vườn cây','Garden pool'],[179,'Thư viện','Library'],[222,'Sân thể thao','Sports court']];
+const photos=[['palm','Hồ bơi Palm Breeze','Palm Breeze Pool'],['gym','Phòng tập The Grand Gym','The Grand Gym'],['golf','Phòng tập golf 3D','Golf simulator'],['lobby','Sảnh đón chính','Main lobby'],['lumina','Hồ bơi Lumina','Lumina Pool']];
 function paint(){
  $('#cover').src=[17,339,65][slide]+'.webp';$('#count').textContent='0'+(slide+1)+' / 03';
- $('#feature').src=photos[g][0]+'.webp';$('#caption').textContent=photos[g][en?2:1]
+ $('#feature').src=photos[g][0]+'.webp';$('#feature').alt=photos[g][en?2:1];$('#caption').textContent='0'+(g+1)+' / 05　'+$('#feature').alt
 }
 all('aside button').forEach((b,i)=>b.onclick=()=>{slide=(slide+(i?1:2))%3;paint()});
-all('#gallery button').forEach((b,i)=>b.onclick=()=>{g=(g+(i?1:2))%3;paint()});
+all('#gallery button').forEach((b,i)=>b.onclick=()=>{g=(g+(i?1:photos.length-1))%photos.length;paint()});
 $('#language').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'vi';$('#language').textContent=en?'VI':'EN';all('[data-en]').forEach(e=>{if(!e.dataset.vi)e.dataset.vi=e.textContent;e.textContent=en?e.dataset.en:e.dataset.vi});paint()};
 $('#menu').onclick=()=>$('nav').classList.toggle('open');$('nav').onclick=()=>$('nav').classList.remove('open');
 const modal=$('dialog');all('.plan').forEach((b,i)=>b.onclick=()=>{$('dialog img').src='p'+(i+1)+'.webp';modal.showModal()});modal.onclick=e=>{if(e.target!==$('dialog img'))modal.close()};paint()
